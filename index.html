@@ -7,159 +7,152 @@
 <meta name="description" content="Md Litan Ali — physics-trained quantitative researcher working on stochastic modeling, physics-informed machine learning and systematic trading.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
 
 <header class="top">
-  <div class="wrap bar">
-    <a class="brand" href="#home">Md Litan Ali</a>
-    <nav>
-      <a href="#home">Home</a>
-      <a href="#news">News</a>
-      <a href="#research">Research</a>
-      <a href="#experience">Experience</a>
-      <a href="#education">Education</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-    </nav>
+  <div class="bar">
+    <a class="brand" href="index.html">Md Litan Ali</a>
+    <button class="menu" aria-label="Menu" onclick="document.querySelector('.nav').classList.toggle('open')"><i class="fa-solid fa-bars"></i></button>
+    <ul class="nav">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#news">News</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </div>
 </header>
 
-<main class="wrap">
-
-<section id="home" class="hero">
-  <div class="mono" aria-hidden="true">MLA</div>
-  <div>
-    <h1>Md Litan Ali</h1>
-    <p class="role">Quantitative Researcher · Physics-Informed Machine Learning</p>
-    <p class="place">Brooklyn, New York</p>
-    <p class="links">
-      <a href="mailto:litanali2009@gmail.com">Email</a>
-      <a href="https://github.com/alilitan">GitHub</a>
-      <!-- Add when ready: <a href="assets/Md_Litan_Ali_CV.pdf">CV</a> <a href="https://www.linkedin.com/in/...">LinkedIn</a> -->
-    </p>
+<div id="home" class="hero">
+  <div class="side">
+    <!-- To use a photo: put it at assets/photo.jpg and replace this div with
+         <img class="portrait" src="assets/photo.jpg" alt="Md Litan Ali"> -->
+    <div class="portrait" aria-label="Md Litan Ali">MLA</div>
+    <div class="icons">
+      <!-- CV button: add a CV without your phone number at assets/cv.pdf, then uncomment:
+      <a class="pill" href="assets/cv.pdf"><i class="fa-solid fa-file-pdf"></i> CV</a> -->
+      <a href="mailto:litanali2009@gmail.com" title="Email"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://github.com/alilitan" title="GitHub"><i class="fa-brands fa-github"></i></a>
+      <!-- <a href="https://www.linkedin.com/in/YOUR-ID" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a> -->
+    </div>
+    <div class="badge">⚛️ Physics · Quant · ML</div>
   </div>
-</section>
 
-<section class="intro">
-  <p>I am a physics-trained quantitative researcher. My work brings the tools of statistical mechanics and stochastic calculus to financial and energy markets: stochastic differential equations, Monte Carlo simulation, and physics-informed neural networks (PINNs) and diffusion models.</p>
-  <p>I build systematic trading systems end to end, from signal research and walk-forward backtesting to automated execution and risk control. I also work as an accountant in financial operations and budget forecasting in New York.</p>
-  <h3>Research interests</h3>
-  <ul class="interests">
-    <li><b>Physics-informed ML for markets.</b> PINNs and SDE-driven generative models for price dynamics and forecasting.</li>
-    <li><b>Wholesale electricity markets.</b> Physics-informed models for U.S. power prices, with a focus on ERCOT.</li>
-    <li><b>Stochastic modeling and risk.</b> Ornstein–Uhlenbeck and jump-diffusion processes, variance-reduced Monte Carlo, VaR/CVaR.</li>
-    <li><b>Signal extraction from noisy data.</b> Spectral analysis, Kalman filtering and MCMC, carried over from gravitational-wave data work.</li>
-  </ul>
-</section>
+  <div class="bio">
+    <p>I am a physics-trained <b>Quantitative Researcher</b> and algorithmic trading systems developer based in Brooklyn, New York. I hold an M.Sc. in Physics from <a href="https://www.utrgv.edu/">The University of Texas Rio Grande Valley</a> and an M.Sc. and B.Sc. in Physics from the <a href="https://www.du.ac.bd/">University of Dhaka</a>.</p>
+    <p>I bring the tools of <b>statistical mechanics and stochastic calculus</b> to financial and energy markets, and build systematic trading systems end to end: signal research, walk-forward backtesting, automated execution and risk control. My research focuses on:</p>
+    <ul class="areas">
+      <li><b>Physics-Informed ML for Markets:</b> PINNs and SDE-driven generative models for price dynamics and forecasting.</li>
+      <li><b>Wholesale Electricity Markets:</b> Physics-informed models for U.S. power prices, with a focus on ERCOT.</li>
+      <li><b>Stochastic Modeling &amp; Risk:</b> Ornstein–Uhlenbeck and jump-diffusion processes, variance-reduced Monte Carlo, VaR/CVaR.</li>
+      <li><b>Signal Extraction from Noisy Data:</b> Spectral analysis, Kalman filtering and MCMC, carried over from LIGO gravitational-wave data work.</li>
+    </ul>
+    <p><b>Mission:</b> Turning the rigor of physical modeling into reliable, interpretable tools for markets and energy systems.</p>
+    <blockquote class="callout">📢 Open to quantitative research roles and research collaborations in energy-market modeling. See the <a href="#contact">Contact</a> section.</blockquote>
+  </div>
+</div>
+
+<main class="page">
 
 <section id="news">
   <h2>News</h2>
   <ul class="news">
-    <li><span class="d">Dec 2026</span> Started a research project on physics-informed machine learning for U.S. wholesale electricity markets (ERCOT).</li>
-    <li><span class="d">Nov 2024</span> Joined Lifespire Inc. in Manhattan as an accountant in financial operations and budget forecasting.</li>
-    <li><span class="d">Feb 2022</span> Began independent quantitative research and systematic trading.</li>
-    <li><span class="d">2019</span> Completed an M.Sc. in Physics at the University of Texas Rio Grande Valley.</li>
+    <li><span class="date">Dec 2026</span><span><span class="new">NEW</span>Started a research project on <span class="hl">Physics-Informed Machine Learning for U.S. Wholesale Electricity Markets</span> (ERCOT).</span></li>
+    <li><span class="date">Dec 2026</span><span><span class="new">NEW</span>Launched this website. 🌐</span></li>
+    <li><span class="date">Nov 2024</span><span>Joined <span class="hl">Lifespire Inc.</span> in Manhattan as an accountant in financial operations and budget forecasting.</span></li>
+    <li><span class="date">Feb 2022</span><span>Began independent quantitative research and systematic trading.</span></li>
+    <li><span class="date">Jan 2020</span><span>Joined <span class="hl">S9 Technology</span> as a Machine Learning Engineer.</span></li>
+    <li><span class="date">2019</span><span>Completed my M.Sc. in Physics at <span class="hl">UT Rio Grande Valley</span>. 🎓</span></li>
   </ul>
 </section>
 
 <section id="research">
-  <h2>Selected projects</h2>
-  <div class="proj">
-    <h3>Physics-informed models for wholesale electricity prices</h3>
-    <p class="meta">Ongoing · Python, PyTorch</p>
-    <p>Combining power-system structure with machine learning to model and forecast prices in U.S. wholesale electricity markets, starting with ERCOT.</p>
-  </div>
-  <div class="proj">
-    <h3>Physics-based alpha research</h3>
-    <p class="meta">2022 – present · Python, PyTorch, JAX</p>
-    <p>Trading strategies built on PINNs, SDE-driven generative models and time-series forecasting, evaluated out of sample against statistical baselines.</p>
-  </div>
-  <div class="proj">
-    <h3>Automated FX trading system</h3>
-    <p class="meta">MQL4 / MetaTrader 4</p>
-    <p>A trading robot for GBP/JPY, GBP/USD and GBP/AUD that trades intraday momentum and mean-reversion regimes, with volatility-adjusted position sizing and hard drawdown limits.</p>
-  </div>
-  <div class="proj">
-    <h3>Stochastic backtesting and risk engine</h3>
-    <p class="meta">Python, C++</p>
-    <p>Parallel walk-forward backtesting with Ornstein–Uhlenbeck and jump-diffusion price models, plus variance-reduced Monte Carlo for VaR and CVaR.</p>
-  </div>
-  <div class="proj">
-    <h3>2D FDTD Maxwell solver</h3>
-    <p class="meta">Graduate research · C++</p>
-    <p>A finite-difference time-domain solver for the coupled Maxwell equations with CFL stability constraints, built for metasurface and phonon-polariton studies.</p>
-  </div>
+  <h2>Selected Research &amp; Projects</h2>
+
+  <div class="year">Ongoing</div>
+  <ul class="pubs">
+    <li>
+      <div><span class="venue">RESEARCH</span><span class="ptitle">Physics-Informed Machine Learning for U.S. Wholesale Electricity Markets</span></div>
+      <div class="pmeta">Md Litan Ali · Independent research, 2026 –</div>
+      <div>Combining power-system structure with machine learning to model and forecast prices in U.S. wholesale electricity markets, starting with ERCOT.</div>
+    </li>
+    <li>
+      <div><span class="venue">QUANT</span><span class="ptitle">Physics-Based Alpha: PINNs and SDE-Driven Generative Models for Trading</span></div>
+      <div class="pmeta">Md Litan Ali · Independent research, 2022 – · Python, PyTorch, JAX</div>
+      <div>End-to-end strategies built on physics-informed neural networks, SDE-driven generative models and time-series forecasting, evaluated out of sample against statistical baselines.</div>
+    </li>
+    <li>
+      <div><span class="venue">SYSTEM</span><span class="ptitle">Automated FX Trading System (MQL4 / MetaTrader 4)</span></div>
+      <div class="pmeta">GBP/JPY · GBP/USD · GBP/AUD · Live deployment</div>
+      <div>Captures intraday momentum and mean-reversion regimes with volatility-adjusted position sizing and strict drawdown controls.</div>
+    </li>
+    <li>
+      <div><span class="venue">SYSTEM</span><span class="ptitle">Stochastic Backtesting &amp; Monte Carlo Risk Engine</span></div>
+      <div class="pmeta">Python · C++</div>
+      <div>Ornstein–Uhlenbeck and jump-diffusion price models with parallel walk-forward backtesting and variance-reduced Monte Carlo VaR/CVaR.</div>
+    </li>
+  </ul>
+
+  <div class="year">Theses</div>
+  <ul class="pubs">
+    <li>
+      <div><span class="venue">M.Sc. 2019</span><span class="ptitle">A Search for a High-Order Excitation of Surface Phonon Polaritons on Silicon Carbide Metasurfaces</span></div>
+      <div class="pmeta"><b>Md Litan Ali</b> · The University of Texas Rio Grande Valley</div>
+      <div class="pnote">Included a 2D FDTD solver for the coupled Maxwell equations (C++) and FTIR spectroscopy of SiO₂ and SiC</div>
+    </li>
+    <li>
+      <div><span class="venue">M.Sc. 2016</span><span class="ptitle">Synthesis and Characterization of Al-Doped SnO₂ Thin Film Deposited Using the Thermal Evaporation Method</span></div>
+      <div class="pmeta"><b>Md Litan Ali</b> · University of Dhaka</div>
+    </li>
+  </ul>
 </section>
 
 <section id="experience">
-  <h2>Experience</h2>
-  <div class="job">
-    <div class="jh"><h3>Quantitative Researcher &amp; Algorithmic Trading Developer</h3><span>Feb 2022 – present</span></div>
-    <p class="org">Independent · Brooklyn, NY</p>
-    <p>Physics-based alpha research, live systematic FX execution, stochastic microstructure modeling and Monte Carlo risk simulation.</p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>Accountant, Financial Operations &amp; Budget Forecasting</h3><span>Nov 2024 – present</span></div>
-    <p class="org">Lifespire Inc. · Manhattan, NY</p>
-    <p>Budget forecasting and variance analysis, accounts payable and receivable, ledger reconciliation and audit-ready reporting.</p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>Machine Learning Engineer, Enterprise Data &amp; Predictive Analytics</h3><span>Jan 2020 – Jun 2021</span></div>
-    <p class="org">S9 Technology · Johns Creek, GA</p>
-    <p>Enterprise ETL with Informatica PowerCenter and Oracle Data Warehouse; ML pipelines in PyTorch, scikit-learn and XGBoost feeding forecasts into IBM Cognos and SAP BusinessObjects.</p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>Graduate Research &amp; Teaching Assistant</h3><span>Aug 2017 – Sep 2019</span></div>
-    <p class="org">University of Texas Rio Grande Valley · Edinburg, TX</p>
-    <p>FDTD numerical solvers, FTIR spectroscopy of SiO₂ and SiC, and weak-signal extraction from noisy LIGO time series using spectral methods, Kalman filters and MCMC.</p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>Research Fellow, Computational Materials &amp; Semiconductor Physics</h3><span>Jan 2016 – Jun 2017</span></div>
-    <p class="org">Bangladesh Atomic Energy Commission · Dhaka</p>
-    <p>C++ simulations of carrier transport and efficiency in thin-film solar cells; fabrication and characterization of Si, Ge and GaAs films.</p>
-  </div>
+  <h2>Professional Experience</h2>
+  <div class="row"><span class="date">Feb 2022 – Present</span><div><strong>Independent · Brooklyn, NY</strong><span class="role">Quantitative Researcher &amp; Algorithmic Trading Systems Developer</span>
+    <ul><li>Physics-based alpha research with PINNs and SDE-driven generative models</li><li>Live automated FX execution (MQL4/MT4) with volatility-adjusted sizing and drawdown controls</li><li>OU and jump-diffusion modeling, walk-forward backtesting, Monte Carlo VaR/CVaR</li></ul></div></div>
+  <div class="row"><span class="date">Nov 2024 – Present</span><div><strong>Lifespire Inc. · Manhattan, NY</strong><span class="role">Accountant, Financial Operations &amp; Budget Forecasting</span>
+    <ul><li>Budget forecasting and variance analysis for multi-period resource allocation</li><li>Accounts payable/receivable, ledger reconciliation and audit-ready reporting</li></ul></div></div>
+  <div class="row"><span class="date">Jan 2020 – Jun 2021</span><div><strong>S9 Technology · Johns Creek, GA</strong><span class="role">Machine Learning Engineer, Enterprise Data &amp; Predictive Analytics</span>
+    <ul><li>Enterprise ETL with Informatica PowerCenter and Oracle Data Warehouse</li><li>ML pipelines in PyTorch, scikit-learn and XGBoost, integrated into IBM Cognos and SAP BusinessObjects</li></ul></div></div>
+  <div class="row"><span class="date">Aug 2017 – Sep 2019</span><div><strong>The University of Texas Rio Grande Valley</strong><span class="role">Graduate Research &amp; Teaching Assistant, Computational &amp; Statistical Physics</span>
+    <ul><li>2D FDTD numerical solver with CFL stability constraints; FTIR spectroscopy</li><li>Weak-signal extraction from noisy LIGO time series (spectral analysis, Kalman filtering, MCMC)</li></ul></div></div>
+  <div class="row"><span class="date">Jan 2016 – Jun 2017</span><div><strong>Bangladesh Atomic Energy Commission · Dhaka</strong><span class="role">Research Fellow, Computational Materials &amp; Semiconductor Physics</span>
+    <ul><li>C++ simulations of carrier transport and efficiency in thin-film solar cells</li><li>Fabrication and characterization of Si, Ge and GaAs thin films</li></ul></div></div>
 </section>
 
 <section id="education">
   <h2>Education</h2>
-  <div class="job">
-    <div class="jh"><h3>M.Sc. in Physics</h3><span>2019</span></div>
-    <p class="org">University of Texas Rio Grande Valley</p>
-    <p>Thesis: <i>A Search for a High-Order Excitation of Surface Phonon Polaritons on Silicon Carbide Metasurfaces</i></p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>M.Sc. in Physics</h3><span>2016</span></div>
-    <p class="org">University of Dhaka</p>
-    <p>Thesis: <i>Synthesis and Characterization of Al-Doped SnO₂ Thin Film Deposited Using the Thermal Evaporation Method</i></p>
-  </div>
-  <div class="job">
-    <div class="jh"><h3>B.Sc. in Physics</h3><span>2014</span></div>
-    <p class="org">University of Dhaka</p>
-  </div>
+  <div class="row"><span class="date">2019</span><div><strong>The University of Texas Rio Grande Valley</strong><span class="role">M.Sc. in Physics</span><ul><li>Coursework: Classical Mechanics, Electrodynamics, Statistical Mechanics, Mathematical Physics</li></ul></div></div>
+  <div class="row"><span class="date">2016</span><div><strong>University of Dhaka</strong><span class="role">M.Sc. in Physics</span><ul><li>Coursework: Non-Equilibrium Statistical Mechanics, General Relativity &amp; Cosmology, Quantum Field Theory</li></ul></div></div>
+  <div class="row"><span class="date">2014</span><div><strong>University of Dhaka</strong><span class="role">B.Sc. in Physics</span><ul><li>Coursework: Quantum Mechanics, Differential Equations, Linear Algebra, Numerical Analysis, Statistics, Scientific Computing</li></ul></div></div>
 </section>
 
 <section id="skills">
-  <h2>Skills</h2>
-  <dl class="skills">
-    <dt>Programming</dt><dd>Python (NumPy, SciPy, pandas, PyTorch, JAX, TensorFlow, scikit-learn, statsmodels), C++, SQL, MQL4, Linux, Git, Docker</dd>
-    <dt>Quantitative methods</dt><dd>SDEs, Monte Carlo, Bayesian inference, statistical mechanics, time-series forecasting, Kalman filtering, spectral analysis, MCMC, FDTD</dd>
-    <dt>ML &amp; trading</dt><dd>PINNs, diffusion models, reinforcement learning, Transformers/LSTMs, XGBoost/LightGBM, tick-level backtesting, VaR/CVaR</dd>
-    <dt>Data &amp; finance</dt><dd>Informatica PowerCenter, Oracle DW, IBM Cognos, SAP BusinessObjects, budget forecasting, variance analysis</dd>
-  </dl>
+  <h2>Technical Skills</h2>
+  <ul class="skills">
+    <li><strong>Programming</strong><span>Python (NumPy, SciPy, pandas, PyTorch, JAX, TensorFlow, scikit-learn, statsmodels), C++, SQL, MQL4, Linux, Git, Docker</span></li>
+    <li><strong>Quantitative Methods</strong><span>SDEs, Monte Carlo, Bayesian inference, statistical mechanics, time-series forecasting, Kalman filtering, spectral analysis, MCMC, FDTD</span></li>
+    <li><strong>ML &amp; Trading</strong><span>PINNs, diffusion models, reinforcement learning, Transformers/LSTMs, XGBoost/LightGBM, tick-level backtesting, VaR/CVaR</span></li>
+    <li><strong>Data &amp; Finance</strong><span>Informatica PowerCenter, Oracle DW, IBM Cognos, SAP BusinessObjects, budget forecasting, variance analysis</span></li>
+  </ul>
 </section>
 
 <section id="contact">
   <h2>Contact</h2>
-  <p>Brooklyn, New York<br>
-  <a href="mailto:litanali2009@gmail.com">litanali2009@gmail.com</a></p>
-  <p>I'm open to conversations about quantitative research roles, energy-market modeling and research collaborations.</p>
+  <div class="row"><span class="date">Email</span><div><a href="mailto:litanali2009@gmail.com">litanali2009@gmail.com</a></div></div>
+  <div class="row"><span class="date">Location</span><div>Brooklyn, New York, USA</div></div>
+  <div class="row"><span class="date">GitHub</span><div><a href="https://github.com/alilitan">github.com/alilitan</a></div></div>
 </section>
 
 </main>
 
-<footer class="wrap foot">© 2026 Md Litan Ali</footer>
+<footer class="foot">Copyright © 2026 Md Litan Ali. All Rights Reserved.</footer>
 </body>
 </html>
